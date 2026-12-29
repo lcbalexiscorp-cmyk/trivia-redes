@@ -1,0 +1,4 @@
+trivia.db
+__pycache__/
+.venv/
+*.pyc

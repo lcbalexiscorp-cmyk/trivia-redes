@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Cuál es un ejemplo de computación en la nube?",
+    "imagen": null,
+    "tipo": "unica",
+    "opciones": [
+      {"clave": "A", "texto": "Una interacción continua entre personas, procesos, datos y cosas.", "correcta": false},
+      {"clave": "B", "texto": "Una infraestructura de red que abarca un área geográfica extensa.", "correcta": false},
+      {"clave": "C", "texto": "Un estilo arquitectónico de la red informática mundial.", "correcta": false},
+      {"clave": "D", "texto": "Un servicio que ofrece acceso a pedido a los recursos compartidos.", "correcta": true}
+    ],
+    "justificacion": "La computación en la nube permite acceder bajo demanda a recursos compartidos y configurables a través de la red."
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cuál es la diferencia clave entre un hipervisor de tipo 1 y uno de tipo 2?",
+    "imagen": null,
+    "tipo": "unica",
+    "opciones": [
+      {"clave": "A", "texto": "Tipo 1 corre directo sobre el hardware; tipo 2 requiere un SO anfitrión.", "correcta": true},
+      {"clave": "B", "texto": "Tipo 1 solo virtualiza servidores; tipo 2 solo estaciones de trabajo.", "correcta": false},
+      {"clave": "C", "texto": "Tipo 1 corre en sistemas especializados; tipo 2 en escritorio.", "correcta": false},
+      {"clave": "D", "texto": "Tipo 1 virtualiza todo el SO servidor; tipo 2 solo Linux y Mac.", "correcta": false}
+    ],
+    "justificacion": "Los hipervisores Tipo 1 (bare-metal) corren directo sobre el hardware; los Tipo 2 dependen de un SO anfitrión."
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué afirmación es verdadera sobre el cliente UDP durante una sesión con un servidor?",
+    "imagen": null,
+    "tipo": "unica",
+    "opciones": [
+      {"clave": "A", "texto": "Se realiza un handshake de tres vías antes de transmitir datos.", "correcta": false},
+      {"clave": "B", "texto": "Los datagramas que llegan desordenados no se reordenan.", "correcta": true},
+      {"clave": "C", "texto": "Se debe establecer una sesión para intercambiar datagramas.", "correcta": false},
+      {"clave": "D", "texto": "Los servidores deben usar puertos > 1024 para UDP.", "correcta": false}
+    ],
+    "justificacion": "UDP es sin conexión y de mejor esfuerzo: no numera ni reordena datagramas."
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué dos afirmaciones son verdaderas sobre VLANs? (Selecciona todas las correctas)",
+    "imagen": null,
+    "tipo": "multiple",
+    "opciones": [
+      {"clave": "A", "texto": "Segmentan el dominio de broadcast.", "correcta": true},
+      {"clave": "B", "texto": "Requieren un router o switch Capa 3 para comunicar VLANs distintas.", "correcta": true},
+      {"clave": "C", "texto": "Aumentan el tamaño del dominio de colisión.", "correcta": false},
+      {"clave": "D", "texto": "Eliminan la necesidad de direcciones IP.", "correcta": false}
+    ],
+    "justificacion": "Las VLAN segmentan el dominio de broadcast y necesitan enrutamiento inter-VLAN (router-on-a-stick o SVI en switch Capa 3)."
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué comando se usa para probar conectividad a la interfaz de bucle invertido?",
+    "imagen": null,
+    "tipo": "unica",
+    "opciones": [
+      {"clave": "A", "texto": "ping 127.0.0.1", "correcta": true},
+      {"clave": "B", "texto": "ping 255.255.255.255", "correcta": false},
+      {"clave": "C", "texto": "ping 0.0.0.0", "correcta": false},
+      {"clave": "D", "texto": "ping loopback", "correcta": false}
+    ],
+    "justificacion": "127.0.0.0/8 está reservado para loopback y prueba la pila TCP/IP local."
+  }
+]
